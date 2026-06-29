@@ -14,3 +14,14 @@ export interface Project {
   owner_id: string;
   created_at: string;
 }
+
+export interface Consultation {
+  id: string;
+  patient_name: string;
+  symptoms: string;
+  diagnosis: string | null;
+  prescription: string | null;
+  status: 'pending' | 'completed' | 'cancelled';
+  doctor_id: string;
+  created_at: string;
+}

@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, FolderKanban, Settings, LogOut } from 'lucide-react';
+import { LayoutDashboard, FolderKanban, Settings, LogOut, Stethoscope } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import { useAuthStore } from '../store/useAuthStore';
 
@@ -13,6 +13,7 @@ export default function Sidebar() {
 
   const navItems = [
     { to: '/', icon: LayoutDashboard, label: '仪表盘' },
+    { to: '/consultations', icon: Stethoscope, label: '问诊记录' },
     { to: '/projects', icon: FolderKanban, label: '项目管理' },
     { to: '/settings', icon: Settings, label: '个人设置' },
   ];

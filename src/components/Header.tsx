@@ -4,6 +4,7 @@ import { User, Bell } from 'lucide-react';
 
 const routeNames: Record<string, string> = {
   '/': '仪表盘',
+  '/consultations': '问诊记录',
   '/projects': '项目管理',
   '/settings': '个人设置',
 };

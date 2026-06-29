@@ -6,6 +6,7 @@ import { useAuthStore } from './store/useAuthStore';
 import Layout from './components/Layout';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
+import Consultations from './pages/Consultations';
 import Projects from './pages/Projects';
 import Settings from './pages/Settings';
 
@@ -36,6 +37,7 @@ function App() {
         
         <Route path="/" element={<Layout />}>
           <Route index element={<Dashboard />} />
+          <Route path="consultations" element={<Consultations />} />
           <Route path="projects" element={<Projects />} />
           <Route path="settings" element={<Settings />} />
         </Route>
