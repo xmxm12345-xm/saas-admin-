@@ -1,0 +1,6 @@
+{
+  "name": "ZenHerb TCM 禅医堂",
+  "description": "中医药健康管理与AI养生助手，包含健康档案建立、中药材百科搜索、多步症状自查和AI智能健康管家。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
